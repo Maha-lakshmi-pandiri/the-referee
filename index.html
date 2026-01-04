@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>The Referee – Decision Helper</title>
+</head>
+<body>
+  <h1>The Referee 🏁</h1>
+  <p>Compare AWS Lambda vs EC2 and understand trade-offs</p>
+
+  <label>Traffic Level:</label>
+  <select id="traffic">
+    <option value="low">Low</option>
+    <option value="high">High</option>
+  </select>
+
+  <br><br>
+
+  <label>Budget:</label>
+  <select id="budget">
+    <option value="low">Low</option>
+    <option value="high">High</option>
+  </select>
+
+  <br><br>
+
+  <button onclick="compare()">Compare</button>
+
+  <p id="result"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
